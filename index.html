@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gửi crush của tớ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <main class="page-shell">
+    <section class="love-stage" aria-labelledby="title">
+      <div class="photo-orbit" aria-hidden="true">
+        <div class="photo-frame">
+          <span class="moon"></span>
+          <span class="spark spark-one"></span>
+          <span class="spark spark-two"></span>
+          <span class="heart-core">♥</span>
+        </div>
+      </div>
+
+      <div class="message">
+        <p class="eyebrow">Có một điều tớ muốn nói...</p>
+        <h1 id="title">Làm người yêu tớ nha?</h1>
+        <p class="letter">
+          Từ ngày gặp cậu, những ngày bình thường của tớ tự nhiên có thêm một lý do để vui.
+          Tớ không hứa sẽ hoàn hảo, nhưng tớ hứa sẽ thật lòng, quan tâm và luôn chọn cậu bằng sự dịu dàng nhất.
+        </p>
+
+        <div class="answer-row" aria-label="Chọn câu trả lời">
+          <button class="btn btn-yes" id="yesBtn" type="button">
+            <span>Đồng ý</span>
+          </button>
+          <button class="btn btn-no" id="noBtn" type="button">
+            <span>Từ chối</span>
+          </button>
+        </div>
+        <p class="plead-note" id="pleadNote" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="promise-strip" aria-label="Lời hứa nhỏ">
+      <article>
+        <strong>Quan tâm</strong>
+        <span>Tớ sẽ nhớ những điều nhỏ xíu làm cậu vui.</span>
+      </article>
+      <article>
+        <strong>Lắng nghe</strong>
+        <span>Cậu có thể kể mọi chuyện, tớ sẽ ở đây.</span>
+      </article>
+      <article>
+        <strong>Thật lòng</strong>
+        <span>Mọi điều tớ nói hôm nay đều là thật.</span>
+      </article>
+    </section>
+  </main>
+
+  <div class="modal" id="loveModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button class="close-btn" id="closeBtn" type="button" aria-label="Đóng">×</button>
+      <p class="modal-heart" aria-hidden="true">♥</p>
+      <h2 id="modalTitle">Tớ yêu cậu nhiều lắm</h2>
+      <p>Tớ biết ngay mà! Vậy từ hôm nay, cho tớ được chăm sóc nụ cười của cậu nhé.</p>
+      <button class="btn btn-yes" id="celebrateBtn" type="button">
+        <span>Thả tim tiếp</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
